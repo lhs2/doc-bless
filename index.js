@@ -23,7 +23,7 @@ client.once(Events.ClientReady, () => {
 
 client.on(Events.InteractionCreate, async (interaction) => {
   if (interaction.isChatInputCommand()) {
-    if (interaction.commandName === "bencao") {
+    if (interaction.commandName === "bensa") {
       const valor = Math.floor(Math.random() * 101);
       const imagem = valor > 50 ? imagemAlta : imagemBaixa;
   
